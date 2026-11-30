@@ -253,7 +253,7 @@ img {
   filter: blur(120px);
   pointer-events: none;
   z-index: 0;
-  opacity: 0.18;
+  opacity: 0.1;
 }
 
 .glow-1 {
@@ -870,7 +870,7 @@ img {
 }
 
 .cyber-project-card:hover {
-  transform: translateY(-8px);
+  transform: translateY(-4px);
   border-color: var(--accent-emerald);
   box-shadow: var(--shadow-glow);
 }
