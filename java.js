@@ -157,7 +157,7 @@ document.addEventListener("DOMContentLoaded", () => {
     4: {
       title: "4. Apartment Management System",
       category: "Full-Stack Web App",
-      image: "images/project_4.jpg",
+      image: "images/project_4.png",
       description:
         "Developed a full-featured apartment management system with tenant tracking, lease management, and maintenance request handling.",
       features: [
